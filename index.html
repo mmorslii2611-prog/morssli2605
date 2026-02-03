@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Future Wife ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: none;
+}
+
+section.active {
+    display: block;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    background: #ff4b5c;
+    color: white;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+button:hover {
+    background: #ff1e38;
+}
+
+.flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower {
+    position: absolute;
+    font-size: 24px;
+    animation: fall 10s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10%); opacity: 1; }
+    100% { transform: translateY(110vh); opacity: 0; }
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="flowers" id="flowers"></div>
+
+<!-- PAGE 1 -->
+<section id="page1" class="active">
+<div class="content">
+<h1>Welcome My Love ❤️</h1>
+<p>
+My future wife,<br><br>
+I love you deeply, honestly, and endlessly.<br>
+You are not just my love, you are my destiny,<br>
+my peace, my dream, and my forever.<br><br>
+Every heartbeat of mine whispers your name,<br>
+and every prayer I make carries your soul with it.
+</p>
+<button onclick="goToPage(2)">Next ❤️</button>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2">
+<div class="content">
+<h1>My Prayer For You 🤲</h1>
+<p style="font-size:1.3em">
+اللهم وفقها في حياتها، واملأ قلبها طمأنينة وسعادة،  
+واكتب لها الخير حيث كان، واصرف عنها كل شر،  
+واجعل أيامها نورًا وراحة،  
+وارزقنا معًا التوفيق والعافية في دنيانا وآخرتنا،  
+واجمعني بها على الخير، وبارك لنا في كل خطوة،  
+واكتب لنا حياة مليئة بالحب والرضا والقرب منك يا رب 🤍
+</p>
+<button onclick="goToPage(3)">Next 🌹</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3">
+<div class="content">
+<h1>For You Only 🌹</h1>
+<p>
+Blue roses for your calm soul 💙<br>
+Red roses for my endless love ❤️<br><br>
+You are beautiful, rare, and unforgettable.<br>
+You are my choice, my heart, and my future.<br><br>
+No matter how long the road is,<br>
+I will walk it with you… always.
+</p>
+<button onclick="goToPage(1)">Back to Start 💖</button>
+</div>
+</section>
+
+<script>
+function goToPage(n) {
+    document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+    document.getElementById("page" + n).classList.add("active");
+}
+
+// Flowers
+const flowers = ["🌹","🌹","🌹","🌷","💙","❤️"];
+const container = document.getElementById("flowers");
+
+for (let i = 0; i < 40; i++) {
+    let f = document.createElement("div");
+    f.className = "flower";
+    f.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+    f.style.left = Math.random() * 100 + "%";
+    f.style.animationDuration = (6 + Math.random() * 6) + "s";
+    container.appendChild(f);
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ikram ❤️ My Future Wife</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: none;
+}
+
+section.active {
+    display: block;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    background: #ff4b5c;
+    color: white;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+button:hover {
+    background: #ff1e38;
+}
+
+.flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower {
+    position: absolute;
+    font-size: 24px;
+    animation: fall 10s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10%); opacity: 1; }
+    100% { transform: translateY(110vh); opacity: 0; }
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="flowers" id="flowers"></div>
+
+<!-- PAGE 1 -->
+<section id="page1" class="active">
+<div class="content">
+<h1>Welcome My Love, Ikram ❤️</h1>
+<p>
+My future wife Ikram,<br><br>
+I love you deeply, honestly, and endlessly.<br>
+You are not just my love, you are my destiny,<br>
+my peace, my dream, and my forever.<br><br>
+Every heartbeat of mine whispers your name, Ikram,<br>
+and every prayer I make carries you within it.
+</p>
+<button onclick="goToPage(2)">Next ❤️</button>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2">
+<div class="content">
+<h1>A Prayer For Ikram 🤲</h1>
+<p style="font-size:1.3em">
+اللهم وفق إكرام في حياتها، واملأ قلبها طمأنينة وسعادة،  
+واكتب لها الخير حيث كان، واصرف عنها كل شر،  
+واجعل أيامها نورًا وراحة،  
+وارزقنا معًا التوفيق والعافية في دنيانا وآخرتنا،  
+واجمعني بها على الخير، وبارك لنا في كل خطوة،  
+واكتب لنا حياة مليئة بالحب والرضا والقرب منك يا رب 🤍
+</p>
+<button onclick="goToPage(3)">Next 🌹</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3">
+<div class="content">
+<h1>For Ikram Only 🌹</h1>
+<p>
+Blue roses for your calm soul, Ikram 💙<br>
+Red roses for my endless love for you ❤️<br><br>
+You are beautiful, rare, and unforgettable.<br>
+You are my choice, my heart, and my future wife.<br><br>
+No matter how long the road is,<br>
+I will walk it with you, Ikram… always.
+</p>
+<button onclick="goToPage(1)">Back to Start 💖</button>
+</div>
+</section>
+
+<script>
+function goToPage(n) {
+    document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+    document.getElementById("page" + n).classList.add("active");
+}
+
+// Flowers
+const flowers = ["🌹","🌹","🌹","🌷","💙","❤️"];
+const container = document.getElementById("flowers");
+
+for (let i = 0; i < 40; i++) {
+    let f = document.createElement("div");
+    f.className = "flower";
+    f.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+    f.style.left = Math.random() * 100 + "%";
+    f.style.animationDuration = (6 + Math.random() * 6) + "s";
+    container.appendChild(f);
+}
+</script>
+
+</body>
+</html>
